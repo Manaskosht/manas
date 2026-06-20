@@ -4,3 +4,11 @@
 *.tfstate
 *.tfstate.*
 .terraform/
+.config/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.config/
+**/.terraform/
+*.tfstate
+*.tfstate.*
