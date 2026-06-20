@@ -1,0 +1,2 @@
+I am learning Devops. In Devops the ci/cd,docker ,kubernetes,aws.jira,linux,ubantu,gcp,azure.
+
